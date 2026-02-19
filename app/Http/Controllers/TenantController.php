@@ -33,4 +33,11 @@ class TenantController extends Controller
         ];
         return view('super_admin.tenant.index', $data);
     }
+
+    public function create(){
+        $data = [
+            'page' => 'Create Tenant',
+        ];
+        return view('super_admin.tenant.create', $data);
+    }
 }
